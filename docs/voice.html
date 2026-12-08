@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Голосовой чат — Снежный континент</title>
+  <meta name="description" content="Подключение, голосовые группы и голосовые эффекты.">
+  <meta name="theme-color" content="#0c1826">
+  <meta property="og:title" content="Голосовой чат — Снежный континент">
+  <meta property="og:description" content="Подключение, голосовые группы и голосовые эффекты.">
+  <meta property="og:type" content="website">
+  
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('wiki-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body class="page-article" data-discord="https://discord.gg/NzfQ3A9JKG">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" data-header>
+  <div class="header__inner">
+    <a class="brand" href="index.html" aria-label="Снежный континент — на главную">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M16 3v26"/><path d="M16 3v26" transform="rotate(60 16 16)"/><path d="M16 3v26" transform="rotate(120 16 16)"/><path d="M16 8l-3-3M16 8l3-3M16 24l-3 3M16 24l3 3"/><path d="M10.7 12.5l-4-1M10.7 12.5l-1-4M21.3 19.5l4 1M21.3 19.5l1 4"/><path d="M21.3 12.5l4-1M21.3 12.5l1-4M10.7 19.5l-4 1M10.7 19.5l-1 4"/></g><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg></span>
+      <span class="brand__text"><span class="brand__name">Снежный континент</span><span class="brand__sub">Вики для игроков</span></span>
+    </a>
+    <nav class="header__nav" aria-label="Основная навигация">
+      <a class="header__link" href="start.html">Как попасть</a>
+      <a class="header__link" href="client.html">Клиент</a>
+    </nav>
+    <div class="header__actions">
+      <button class="search-trigger" type="button" data-search-open aria-label="Поиск по вики">
+        <span class="search-trigger__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg></span>
+        <span class="search-trigger__text">Поиск</span>
+        <kbd class="search-trigger__kbd">Ctrl K</kbd>
+      </button>
+      <a class="icon-button icon-button--discord" href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener" aria-label="Discord сервера" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M20.3 4.4A19.8 19.8 0 0 0 15.9 3l-.2.4a18.4 18.4 0 0 1 4 1.9 17 17 0 0 0-14.4 0 18.4 18.4 0 0 1 4-1.9L9.1 3a19.8 19.8 0 0 0-4.4 1.4C1.8 9.2 1.1 13.9 1.4 18.5A19.9 19.9 0 0 0 7.5 21l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14 14 0 0 0 12.4 0l.5.4a12.9 12.9 0 0 1-2 1L19.5 21a19.9 19.9 0 0 0 6.1-2.5c.4-5.3-.7-9.9-3.3-14.1ZM8.7 15.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a>
+      <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Сменить тему">
+        <span class="theme-toggle__sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></span><span class="theme-toggle__moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg></span>
+      </button>
+      <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+  <div class="mobile-backdrop" data-menu-close hidden></div>
+  <div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Разделы вики">
+  <div class="sidebar__inner">
+    <nav class="side-nav">
+      <p class="side-nav__title">Начало</p>
+      <a class="side-link" href="index.html">Главная</a>
+      <a class="side-link" href="start.html">Как попасть</a>
+      <a class="side-link" href="client.html">Клиент</a>
+    </nav>
+    <nav class="side-nav" id="mechanics" aria-label="Механики">
+      <p class="side-nav__title">Механики <span class="side-nav__count">13</span></p>
+      <a class="side-link is-active" href="voice.html" aria-current="page">Голосовой чат</a>
+      <a class="side-link" href="food.html">Еда и болезни</a>
+      <a class="side-link" href="trades.html">Жители и торговля</a>
+      <a class="side-link" href="world.html">Зима и мир</a>
+      <a class="side-link" href="names.html">Имена над головой</a>
+      <a class="side-link" href="fire.html">Костёр и жилище</a>
+      <a class="side-link" href="downed.html">Нокаут и травмы</a>
+      <a class="side-link" href="weather.html">Погода и метеорология</a>
+      <a class="side-link" href="races.html">Расы</a>
+      <a class="side-link" href="tying.html">Связывание и плен</a>
+      <a class="side-link" href="garden.html">Теплицы и растения</a>
+      <a class="side-link" href="cold.html">Холод и замерзание</a>
+      <a class="side-link" href="tea.html">Чай и зельеварка</a>
+    </nav>
+    <div class="sidebar__note">
+      <p>Не нашёл ответ?</p>
+      <a href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener">Спроси в Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</aside>
+  <main class="main" id="main">
+    <article class="article">
+      <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span class="breadcrumb__sep">/</span><a href="index.html#mechanics">Механики</a><span class="breadcrumb__sep">/</span><span aria-current="page">Голосовой чат</span></nav>
+      <header class="article__head">
+        <p class="eyebrow">Механики</p>
+        <h1>Голосовой чат</h1>
+        <p class="lead">Голосовой чат работает через клиентский мод. Здесь — как подключиться, собраться в группу и почему голосовые эффекты доступны не всем.</p>
+        <div class="article__meta">
+          <span>2 мин чтения</span>
+          <span>Обновлено 8 декабря 2026</span>
+        </div>
+      </header>
+      <div class="article__body">
+<h2 id="podklyuchenie">Подключение<a class="heading-anchor" href="#podklyuchenie" aria-label="Ссылка на раздел">#</a></h2>
+<p>Нужен клиентский мод <strong>PlasmoVoice для Fabric 26.3</strong> и Fabric API. Без мода тебя не слышат, и ты не слышишь других — это ограничение самого голосового чата, а не сервера.</p>
+<p>Клавишу микрофона, режим передачи и радиус слышимости настраивает мод. После установки загляни в его настройки и проверь микрофон.</p>
+<h2 id="gruppy">Группы<a class="heading-anchor" href="#gruppy" aria-label="Ссылка на раздел">#</a></h2>
+<p>Группа нужна, чтобы слышать своих поверх общего канала и не терять связь в шуме. Участники одной группы понимают друг друга на любом языке.</p>
+<ul>
+<li>В группе до <strong>8 человек</strong>.</li>
+<li>Посторонние по-прежнему слышат чужую речь как иностранную.</li>
+<li>Языковой барьер, язык дикаря и то, как тебя слышат другие, описаны в разделе <a href="races.html#golos-i-yazyk">Расы</a>.</li>
+</ul>
+<h2 id="golosovye-effekty">Голосовые эффекты<a class="heading-anchor" href="#golosovye-effekty" aria-label="Ссылка на раздел">#</a></h2>
+<p>На сервере есть голосовые эффекты: голос может звучать ниже, выше, с эхом, шумом рации или шёпотом. Их слышат все, кто находится рядом.</p>
+<p>Обычным игрокам эффекты <strong>недоступны</strong>: доступ к ним ограничен. Это не баг и не пропавшая функция — так настроено на сервере. Если эффект не включается, всё работает как задумано.</p>
+<h2 id="komandy">Команды<a class="heading-anchor" href="#komandy" aria-label="Ссылка на раздел">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>/wv group create &lt;имя&gt;</code></td><td>Создать группу</td></tr><tr><td><code>/wv group invite &lt;игрок&gt;</code></td><td>Пригласить</td></tr><tr><td><code>/wv group join &lt;имя&gt;</code></td><td>Войти по приглашению</td></tr><tr><td><code>/wv group info</code></td><td>Состав группы</td></tr><tr><td><code>/wv group leave</code></td><td>Выйти</td></tr><tr><td><code>/wv group kick &lt;игрок&gt;</code></td><td>Исключить (владелец)</td></tr><tr><td><code>/wv group disband</code></td><td>Расформировать (владелец)</td></tr><tr><td><code>/wv info</code></td><td>Свои настройки и группа</td></tr><tr><td><code>/wv help</code></td><td>Справка</td></tr></tbody></table></div>
+<aside class="callout callout--warning"><p class="callout__title">Шесть говорящих — предел</p>
+<p>Если одновременно говорит больше шести человек, чужая речь глушится, а голосовые эффекты могут не примениться. В большой компании говорите по очереди.</p>
+</aside>
+<p>См. также: <a href="races.html#golos-i-yazyk">Расы</a> — языки и голос дикаря; <a href="client.html">Клиент и ресурспак</a> — где взять голосовой мод.</p>
+      </div>
+      <aside class="inline-note">
+        <p class="inline-note__title">Нашёл неточность?</p>
+        <p>Напиши в Discord — поправим. Механики меняются, а вики должна оставаться точной.</p>
+        <a class="inline-note__link" href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener">Перейти в Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </aside>
+      <nav class="pager" aria-label="Другие механики">
+        <span class="pager__spacer"></span>
+        <a class="pager__link pager__link--next" href="food.html"><span class="pager__label">Следующая</span><span class="pager__title">Еда и болезни</span></a>
+      </nav>
+    </article>
+  </main>
+  <aside class="toc" aria-label="Содержание страницы">
+    <div class="toc__inner">
+      <p class="toc__title">На этой странице</p>
+      <nav class="toc__nav">
+        <a href="#podklyuchenie">Подключение</a>
+        <a href="#gruppy">Группы</a>
+        <a href="#golosovye-effekty">Голосовые эффекты</a>
+        <a href="#komandy">Команды</a>
+      </nav>
+    </div>
+  </aside>
+</div>
+  <footer class="site-footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="index.html"><span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M16 3v26"/><path d="M16 3v26" transform="rotate(60 16 16)"/><path d="M16 3v26" transform="rotate(120 16 16)"/><path d="M16 8l-3-3M16 8l3-3M16 24l-3 3M16 24l3 3"/><path d="M10.7 12.5l-4-1M10.7 12.5l-1-4M21.3 19.5l4 1M21.3 19.5l1 4"/><path d="M21.3 12.5l4-1M21.3 12.5l1-4M10.7 19.5l-4 1M10.7 19.5l-1 4"/></g><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg></span><span class="brand__text"><span class="brand__name">Снежный континент</span><span class="brand__sub">Вики для игроков</span></span></a>
+      <p>Вики для игроков сервера. Механики описаны так, как они работают на сервере.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title">Разделы</p>
+      <a href="start.html">Как попасть на сервер</a>
+      <a href="client.html">Клиент и ресурспак</a>
+      <a href="index.html#mechanics">Все механики</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title">Сервер</p>
+      <a href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener">Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <span>Minecraft 26.3 · Java Edition</span>
+      <span>Обновлено 8 декабря 2026</span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Снежный континент</span>
+    <span>Сделано для игроков, без лишнего.</span>
+  </div>
+</footer>
+  <div class="search" id="search" hidden>
+  <div class="search__backdrop" data-search-close></div>
+  <div class="search__dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="visually-hidden" id="search-title">Поиск по вики</h2>
+    <div class="search__bar">
+      <span class="search__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg></span>
+      <input class="search__input" id="search-input" type="search" placeholder="Механика, предмет или команда" autocomplete="off" spellcheck="false" aria-label="Поисковый запрос">
+      <button class="search__close" type="button" data-search-close aria-label="Закрыть поиск"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="search__results" id="search-results" role="listbox" aria-label="Результаты поиска"></div>
+    <div class="search__footer">
+      <span><kbd>↑</kbd><kbd>↓</kbd> выбор</span>
+      <span><kbd>Enter</kbd> открыть</span>
+      <span><kbd>Esc</kbd> закрыть</span>
+    </div>
+  </div>
+</div>
+  <script src="assets/search-index.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

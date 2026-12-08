@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расы — Снежный континент</title>
+  <meta name="description" content="Человек, дикарь и гуль — способности, ограничения, эволюция и сброс.">
+  <meta name="theme-color" content="#0c1826">
+  <meta property="og:title" content="Расы — Снежный континент">
+  <meta property="og:description" content="Человек, дикарь и гуль — способности, ограничения, эволюция и сброс.">
+  <meta property="og:type" content="website">
+  
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('wiki-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body class="page-article" data-discord="https://discord.gg/NzfQ3A9JKG">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" data-header>
+  <div class="header__inner">
+    <a class="brand" href="index.html" aria-label="Снежный континент — на главную">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M16 3v26"/><path d="M16 3v26" transform="rotate(60 16 16)"/><path d="M16 3v26" transform="rotate(120 16 16)"/><path d="M16 8l-3-3M16 8l3-3M16 24l-3 3M16 24l3 3"/><path d="M10.7 12.5l-4-1M10.7 12.5l-1-4M21.3 19.5l4 1M21.3 19.5l1 4"/><path d="M21.3 12.5l4-1M21.3 12.5l1-4M10.7 19.5l-4 1M10.7 19.5l-1 4"/></g><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg></span>
+      <span class="brand__text"><span class="brand__name">Снежный континент</span><span class="brand__sub">Вики для игроков</span></span>
+    </a>
+    <nav class="header__nav" aria-label="Основная навигация">
+      <a class="header__link" href="start.html">Как попасть</a>
+      <a class="header__link" href="client.html">Клиент</a>
+    </nav>
+    <div class="header__actions">
+      <button class="search-trigger" type="button" data-search-open aria-label="Поиск по вики">
+        <span class="search-trigger__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg></span>
+        <span class="search-trigger__text">Поиск</span>
+        <kbd class="search-trigger__kbd">Ctrl K</kbd>
+      </button>
+      <a class="icon-button icon-button--discord" href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener" aria-label="Discord сервера" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M20.3 4.4A19.8 19.8 0 0 0 15.9 3l-.2.4a18.4 18.4 0 0 1 4 1.9 17 17 0 0 0-14.4 0 18.4 18.4 0 0 1 4-1.9L9.1 3a19.8 19.8 0 0 0-4.4 1.4C1.8 9.2 1.1 13.9 1.4 18.5A19.9 19.9 0 0 0 7.5 21l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14 14 0 0 0 12.4 0l.5.4a12.9 12.9 0 0 1-2 1L19.5 21a19.9 19.9 0 0 0 6.1-2.5c.4-5.3-.7-9.9-3.3-14.1ZM8.7 15.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a>
+      <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Сменить тему">
+        <span class="theme-toggle__sun"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></span><span class="theme-toggle__moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg></span>
+      </button>
+      <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+  <div class="mobile-backdrop" data-menu-close hidden></div>
+  <div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Разделы вики">
+  <div class="sidebar__inner">
+    <nav class="side-nav">
+      <p class="side-nav__title">Начало</p>
+      <a class="side-link" href="index.html">Главная</a>
+      <a class="side-link" href="start.html">Как попасть</a>
+      <a class="side-link" href="client.html">Клиент</a>
+    </nav>
+    <nav class="side-nav" id="mechanics" aria-label="Механики">
+      <p class="side-nav__title">Механики <span class="side-nav__count">13</span></p>
+      <a class="side-link" href="voice.html">Голосовой чат</a>
+      <a class="side-link" href="food.html">Еда и болезни</a>
+      <a class="side-link" href="trades.html">Жители и торговля</a>
+      <a class="side-link" href="world.html">Зима и мир</a>
+      <a class="side-link" href="names.html">Имена над головой</a>
+      <a class="side-link" href="fire.html">Костёр и жилище</a>
+      <a class="side-link" href="downed.html">Нокаут и травмы</a>
+      <a class="side-link" href="weather.html">Погода и метеорология</a>
+      <a class="side-link is-active" href="races.html" aria-current="page">Расы</a>
+      <a class="side-link" href="tying.html">Связывание и плен</a>
+      <a class="side-link" href="garden.html">Теплицы и растения</a>
+      <a class="side-link" href="cold.html">Холод и замерзание</a>
+      <a class="side-link" href="tea.html">Чай и зельеварка</a>
+    </nav>
+    <div class="sidebar__note">
+      <p>Не нашёл ответ?</p>
+      <a href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener">Спроси в Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</aside>
+  <main class="main" id="main">
+    <article class="article">
+      <nav class="breadcrumb" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span class="breadcrumb__sep">/</span><a href="index.html#mechanics">Механики</a><span class="breadcrumb__sep">/</span><span aria-current="page">Расы</span></nav>
+      <header class="article__head">
+        <p class="eyebrow">Механики</p>
+        <h1>Расы</h1>
+        <p class="lead">Раса выпадает при первом входе и меняет почти всё: здоровье, холод, еду, бой, инвентарь и даже то, как тебя слышат.</p>
+        <div class="article__meta">
+          <span>5 мин чтения</span>
+          <span>Обновлено 8 декабря 2026</span>
+        </div>
+      </header>
+      <div class="article__body">
+<h2 id="ruletka-pervogo-vhoda">Рулетка первого входа<a class="heading-anchor" href="#ruletka-pervogo-vhoda" aria-label="Ссылка на раздел">#</a></h2>
+<p>При первом заходе через секунду открывается окно <strong>«Кто ты?»</strong> с прокруткой трёх рас.</p>
+<div class="table-wrap"><table><thead><tr><th>Раса</th><th>Шанс</th></tr></thead><tbody><tr><td>Человек</td><td>85%</td></tr><tr><td>Дикарь</td><td>7,5%</td></tr><tr><td>Гуль</td><td>7,5%</td></tr></tbody></table></div>
+<p>Результат выбирается сразу — анимация только показывает его. Закрыть окно и отменить результат нельзя. После выдачи расы рулетка больше не появляется.</p>
+<h2 id="chelovek">Человек<a class="heading-anchor" href="#chelovek" aria-label="Ссылка на раздел">#</a></h2>
+<p>Базовый класс без бонусов и штрафов: любая еда, любое снаряжение, любые чары. Человек может эволюционировать в дикаря или гуля — специальные действия для этого описаны ниже.</p>
+<h2 id="dikar">Дикарь<a class="heading-anchor" href="#dikar" aria-label="Ссылка на раздел">#</a></h2>
+<h3 id="kak-stat">Как стать</h3>
+<p>Сырое мясо, рыба и гнилая плоть дают <strong>+1</strong> к скрытому прогрессу. Любая другая еда или молоко <strong>обнуляют</strong> прогресс.</p>
+<ul>
+<li>Первые <strong>10 порций</strong> ничего не показывают.</li>
+<li>С <strong>11-й</strong> каждый раз бросается шанс: <strong>5%</strong>, затем <strong>+2,5%</strong> за порцию, максимум <strong>50%</strong>.</li>
+<li>При успехе приходит сообщение об эволюции — наведи на него, чтобы увидеть способности и дебаффы.</li>
+</ul>
+<h3 id="silnye-storony">Сильные стороны</h3>
+<div class="table-wrap"><table><thead><tr><th>Свойство</th><th>Значение</th></tr></thead><tbody><tr><td>Размер</td><td>×1,3</td></tr><tr><td>Здоровье</td><td>30 HP (15 сердец)</td></tr><tr><td>Сила</td><td>Strength I: +3 к урону</td></tr><tr><td>Холод</td><td>Потеря тепла ×0,75; днём в ясную погоду холод не убивает</td></tr><tr><td>Нюх</td><td>Живые существа видны сквозь стены</td></tr></tbody></table></div>
+<p><strong>Первобытный инстинкт.</strong> Зажми <strong>Shift на 3 секунды</strong> — вокруг появятся светящиеся контуры живых существ, видимые через стены. Радиус растёт с 5 до 30 блоков за 25 секунд, отмечается до 40 существ. Отпустил Shift — метки исчезли.</p>
+<h3 id="ogranicheniya">Ограничения</h3>
+<ul>
+<li><strong>Диета:</strong> только сырое мясо. Молоко и зелья разрешены, но молоко обнуляет прогресс эволюции. Зачарованное золотое яблоко — исключение для сброса расы.</li>
+<li><strong>Утомление II постоянно.</strong> Яд, голод и иссушение добавляют уровень, максимум IV.</li>
+<li>Голод, отравление и тошнота от сырого мяса заменяются усталостью.</li>
+<li><strong>Нельзя чаровать</strong>, накладывать чары на наковальне и снимать их на точильном камне.</li>
+<li><strong>Опыт ×0,1</strong> с округлением вниз.</li>
+<li><strong>Чат:</strong> не-дикари видят сообщения дикаря искажёнными, другие дикари — нормальными.</li>
+<li><strong>Голос:</strong> дикаря понимают только другие дикари. Подробности — в разделе <a href="#golos-i-yazyk">Голос и язык</a>.</li>
+</ul>
+<h3 id="otchayanie">Отчаяние</h3>
+<p>Зачарованный инструмент или оружие — трофей. Потеря трофея (выброс, смерть, сундук, рамка, поломка) вешает <strong>«Отчаяние» на 120 секунд</strong>:</p>
+<ul>
+<li>сила −1;</li>
+<li>скорость −1;</li>
+<li>нюх отключён;</li>
+<li>в HUD — треснувшее сердце.</li>
+</ul>
+<p>Возврат предмета снимает отчаяние досрочно.</p>
+<h2 id="gul">Гуль<a class="heading-anchor" href="#gul" aria-label="Ссылка на раздел">#</a></h2>
+<h3 id="kak-stat-2">Как стать</h3>
+<p>Удар зомби по человеку с шансом <strong>30%</strong> накладывает слабость на 10 секунд. Если слабость уже висит и в инвентаре есть <strong>гнилая плоть</strong>, с шансом <strong>10%</strong> игрок становится гулем. Плоть при успехе тратится.</p>
+<h3 id="silnye-storony-2">Сильные стороны</h3>
+<div class="table-wrap"><table><thead><tr><th>Свойство</th><th>Значение</th></tr></thead><tbody><tr><td>Здоровье</td><td>12 HP (6 сердец)</td></tr><tr><td>Кап урона</td><td>Любое попадание — не больше 1 сердца</td></tr><tr><td>Холод</td><td>Полная невосприимчивость</td></tr><tr><td>Голод</td><td>Отсутствует, шкала всегда полная</td></tr><tr><td>Нежить</td><td>Не видит гуля, пока он первым не ударит</td></tr></tbody></table></div>
+<p><strong>Дебафф от удара.</strong> Любой удар по гулю с шансом <strong>30%</strong> вешает случайный негативный эффект на <strong>10 секунд</strong>: слабость, замедление, слепота, тошнота, отравление, голод, усталость или тьма. Уровень зависит от «Небесной кары» на оружии нападающего.</p>
+<h3 id="inventar-i-rezhimy">Инвентарь и режимы</h3>
+<p>У гуля закрыта часть слотов. Переключение — <code>/race mode</code> или <strong>Shift + ПКМ в воздух пустой рукой</strong>.</p>
+<div class="table-wrap"><table><thead><tr><th>Режим</th><th>Доступно</th><th>Закрыто</th></tr></thead><tbody><tr><td>Хотбар (по умолчанию)</td><td>9 слотов хотбара, броня, левая рука</td><td>Основной инвентарь</td></tr><tr><td>Один слот</td><td>Слот 0, броня, левая рука, основной инвентарь</td><td>Слоты 1–8 хотбара</td></tr></tbody></table></div>
+<ul>
+<li>Закрытые слоты заполняются барьерами. Предметы из них временно убираются в тайник и возвращаются при смене режима.</li>
+<li>Барьеры нельзя выбросить, передать, продать, положить в сундук или убрать кликом. После смерти они снимаются до выпадения вещей.</li>
+<li>Смена режима вешает <strong>Weakness I</strong> на 1 + число занятых слотов секунд.</li>
+</ul>
+<h3 id="snaryazhenie">Снаряжение</h3>
+<ul>
+<li><strong>Броня:</strong> кожа, медь, золото, черепаший панцирь, элитры.</li>
+<li><strong>Инструменты:</strong> дерево, камень, медь, золото — меч, топор, кирка, лопата, мотыга, копьё.</li>
+<li><strong>Нельзя:</strong> железо, алмаз, незерит. Неподходящая броня снимается автоматически.</li>
+</ul>
+<h3 id="padenie">Падение</h3>
+<p>Гуль падает по обычным правилам нокаута: манекен, ползание, обыск, подъём, таймер. Отличие одно: после подъёма <strong>«Травма» не накладывается</strong>. Без тепла рядом гуль всё равно умирает по таймеру.</p>
+<p>Подробности — на странице <a href="downed.html">Нокаут и травмы</a>.</p>
+<h2 id="sbros-rasy">Сброс расы<a class="heading-anchor" href="#sbros-rasy" aria-label="Ссылка на раздел">#</a></h2>
+<ol>
+<li>Возьми в руку <strong>зачарованное золотое яблоко</strong> и начни есть.</li>
+<li>Поедание отменится, откроется окно <strong>«Сброс класса»</strong>.</li>
+<li><strong>«Да»</strong> — яблоко тратится, применяются его эффекты, ты становишься человеком, прогресс эволюции и отчаяние сбрасываются.</li>
+<li><strong>«Нет»</strong> или закрытие окна — яблоко остаётся, ничего не меняется.</li>
+</ol>
+<p>Пока окно открыто, яблоко не тратится. Принудительно сбросить другого игрока нельзя.</p>
+<h2 id="golos-i-yazyk">Голос и язык<a class="heading-anchor" href="#golos-i-yazyk" aria-label="Ссылка на раздел">#</a></h2>
+<p>Голосовой чат работает через мод, но понимают друг друга не все. Язык и голос дикаря — часть расы, а не отдельная настройка.</p>
+<h3 id="yazyki">Языки</h3>
+<ul>
+<li>Языки: <strong>русский (ru)</strong>, <strong>английский (en)</strong> и <strong>общий (common)</strong>.</li>
+<li>Язык по умолчанию — русский.</li>
+<li>Сменить свой: <code>/wv lang ru</code> или <code>/wv lang en</code>.</li>
+<li><code>common</code> понимают все — это торговый язык мира.</li>
+</ul>
+<p>Если языки не совпадают, чужая речь звучит искажённо: интонация есть, слова не разобрать. На некоторых настройках сервер может глушить чужой язык полностью.</p>
+<h3 id="dikar-2">Дикарь</h3>
+<p>У дикаря особое место в голосовом чате:</p>
+<ul>
+<li>он <strong>понимает обычную речь</strong>;</li>
+<li>его самого понимают <strong>только другие дикари</strong>;</li>
+<li>общий язык и голосовая группа <strong>не обходят</strong> это правило;</li>
+<li>все остальные вместо его голоса слышат записанные реплики.</li>
+</ul>
+<p>Язык дикаря нельзя выбрать командой — его выдаёт раса. Обычному игроку <code>/wv lang savage</code> не поможет.</p>
+<h3 id="golosovye-effekty">Голосовые эффекты</h3>
+<p>Голосовые эффекты на сервере есть: голос может звучать ниже, выше, с эхом или шумом. Но обычным игрокам они <strong>недоступны</strong> — доступ ограничен. Это не баг и не пропавшая функция, а настройка сервера.</p>
+<p>Подробнее о подключении и группах — на странице <a href="voice.html">Голосовой чат</a>.</p>
+<h2 id="komandy">Команды<a class="heading-anchor" href="#komandy" aria-label="Ссылка на раздел">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>/race</code> или <code>/race info</code></td><td>Раса, режим, отчаяние или падение; при наведении — способности</td></tr><tr><td><code>/race mode</code></td><td>Переключить режим инвентаря гуля</td></tr></tbody></table></div>
+<p>Псевдонимы: <code>/races</code>, <code>/wr</code>.</p>
+<aside class="callout callout--warning"><p class="callout__title">Раса — не выбор на старте</p>
+<p>Рулетка выдаёт результат сразу, и «переиграть» её нельзя. Сброс стоит зачарованного золотого яблока. Не начинай бой с зомби, если не готов стать гулем.</p>
+</aside>
+<p>См. также: <a href="voice.html">Голосовой чат</a> — подключение и группы; <a href="food.html">Еда и болезни</a> — сырое мясо и диета; <a href="cold.html">Холод и замерзание</a> — как раса меняет потерю тепла.</p>
+      </div>
+      <aside class="inline-note">
+        <p class="inline-note__title">Нашёл неточность?</p>
+        <p>Напиши в Discord — поправим. Механики меняются, а вики должна оставаться точной.</p>
+        <a class="inline-note__link" href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener">Перейти в Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </aside>
+      <nav class="pager" aria-label="Другие механики">
+        <a class="pager__link pager__link--prev" href="weather.html"><span class="pager__label">Предыдущая</span><span class="pager__title">Погода и метеорология</span></a>
+        <a class="pager__link pager__link--next" href="tying.html"><span class="pager__label">Следующая</span><span class="pager__title">Связывание и плен</span></a>
+      </nav>
+    </article>
+  </main>
+  <aside class="toc" aria-label="Содержание страницы">
+    <div class="toc__inner">
+      <p class="toc__title">На этой странице</p>
+      <nav class="toc__nav">
+        <a href="#ruletka-pervogo-vhoda">Рулетка первого входа</a>
+        <a href="#chelovek">Человек</a>
+        <a href="#dikar">Дикарь</a>
+        <a href="#gul">Гуль</a>
+        <a href="#sbros-rasy">Сброс расы</a>
+        <a href="#golos-i-yazyk">Голос и язык</a>
+        <a href="#komandy">Команды</a>
+      </nav>
+    </div>
+  </aside>
+</div>
+  <footer class="site-footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="index.html"><span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M16 3v26"/><path d="M16 3v26" transform="rotate(60 16 16)"/><path d="M16 3v26" transform="rotate(120 16 16)"/><path d="M16 8l-3-3M16 8l3-3M16 24l-3 3M16 24l3 3"/><path d="M10.7 12.5l-4-1M10.7 12.5l-1-4M21.3 19.5l4 1M21.3 19.5l1 4"/><path d="M21.3 12.5l4-1M21.3 12.5l1-4M10.7 19.5l-4 1M10.7 19.5l-1 4"/></g><circle cx="16" cy="16" r="1.6" fill="currentColor"/></svg></span><span class="brand__text"><span class="brand__name">Снежный континент</span><span class="brand__sub">Вики для игроков</span></span></a>
+      <p>Вики для игроков сервера. Механики описаны так, как они работают на сервере.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title">Разделы</p>
+      <a href="start.html">Как попасть на сервер</a>
+      <a href="client.html">Клиент и ресурспак</a>
+      <a href="index.html#mechanics">Все механики</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title">Сервер</p>
+      <a href="https://discord.gg/NzfQ3A9JKG" target="_blank" rel="noopener">Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <span>Minecraft 26.3 · Java Edition</span>
+      <span>Обновлено 8 декабря 2026</span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Снежный континент</span>
+    <span>Сделано для игроков, без лишнего.</span>
+  </div>
+</footer>
+  <div class="search" id="search" hidden>
+  <div class="search__backdrop" data-search-close></div>
+  <div class="search__dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="visually-hidden" id="search-title">Поиск по вики</h2>
+    <div class="search__bar">
+      <span class="search__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg></span>
+      <input class="search__input" id="search-input" type="search" placeholder="Механика, предмет или команда" autocomplete="off" spellcheck="false" aria-label="Поисковый запрос">
+      <button class="search__close" type="button" data-search-close aria-label="Закрыть поиск"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="search__results" id="search-results" role="listbox" aria-label="Результаты поиска"></div>
+    <div class="search__footer">
+      <span><kbd>↑</kbd><kbd>↓</kbd> выбор</span>
+      <span><kbd>Enter</kbd> открыть</span>
+      <span><kbd>Esc</kbd> закрыть</span>
+    </div>
+  </div>
+</div>
+  <script src="assets/search-index.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
