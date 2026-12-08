@@ -4,9 +4,9 @@ export const SITE = {
   tagline: 'Вики для игроков',
   version: 'Minecraft 26.3',
   edition: 'Java Edition',
-  // Адрес сервера. Пока пусто — на главной показывается «Адрес уточняется».
+  // Адрес сервера. Если пусто — на главной показывается «Адрес уточняется».
   // Пример: 'play.snowcontinent.ru:25565'
-  address: '',
+  address: '185.9.145.82:30949',
   discord: 'https://discord.gg/NzfQ3A9JKG',
   updated: '8 декабря 2026',
   description:

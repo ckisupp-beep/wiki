@@ -325,7 +325,9 @@ const files = fs.readdirSync(contentDir).filter((f) => f.endsWith('.md'));
 const pages = files.map((file) => {
   const raw = fs.readFileSync(path.join(contentDir, file), 'utf8');
   const { data, body: rawBody } = parseFrontmatter(raw);
-  const body = rawBody.replace(/\{\{discord\}\}/g, SITE.discord);
+  const body = rawBody
+    .replace(/\{\{discord\}\}/g, SITE.discord)
+    .replace(/\{\{address\}\}/g, SITE.address || 'уточняется');
   const slug = data.slug || file.replace(/\.md$/, '');
   const rendered = renderMarkdown(body);
   const words = rendered.html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
@@ -464,6 +466,7 @@ function footer() {
     <div class="footer__col">
       <p class="footer__title">Сервер</p>
       <a href="${SITE.discord}" target="_blank" rel="noopener">Discord ${ICONS.arrow}</a>
+      ${SITE.address ? `<span>Адрес: ${esc(SITE.address)}</span>` : ''}
       <span>${esc(SITE.version)} · ${esc(SITE.edition)}</span>
       <span>Обновлено ${esc(SITE.updated)}</span>
     </div>
